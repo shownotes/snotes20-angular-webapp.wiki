@@ -1,3 +1,4 @@
+* [Data-Model](data-model)
 * [API](API)
 * [Permissions](Permissions)
 * Interfaces to other systems
@@ -5,3 +6,6 @@
     * [Queues](Messaging---Queues)
   * [Editor](Editor-Interface)
   * [Import](Import)
+* Other
+  * [Remaing of episodes](renaming)
+  * [Document Content](doc-content) (=> publications)
