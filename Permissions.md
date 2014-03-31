@@ -5,34 +5,34 @@
 }
 ```
 
-## Permissiontypes
+### Permissiontypes
 
-### `EDIT_PODCAST`
+#### `EDIT_PODCAST`
 * Data: `podcast.slug`
 
-### `PUBLICATION_PODCAST`
+#### `PUBLICATION_PODCAST`
 * Data: `podcast.slug`
 
-### `CREATE_EPISODE`
+#### `CREATE_EPISODE`
 * Data: `podcast.slug`
 
-### `PUBLICATION_EPISODE`
+#### `PUBLICATION_EPISODE`
 * Data: `episode.id`
 
-### `VIEW_DOCUMENT`
+#### `VIEW_DOCUMENT`
 * Data: `document.name`
 
-### `EDIT_DOCUMENT`
+#### `EDIT_DOCUMENT`
 * Data: `document.name`
 
-### `PUBLICATION`
+#### `PUBLICATION`
 * Data: none
 
-### `KICK_USER`
+#### `KICK_USER`
 * Data: none
 
-### `BAN_USER`
+#### `BAN_USER`
 * Data: none
 
-### `CREATE_DOCUMENT`
+#### `CREATE_DOCUMENT`
 * Data: none
