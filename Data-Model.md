@@ -34,3 +34,4 @@
 * +podcast.changedFields
 * +episode.deleted
 * +podcast.deleted
+* PublicationRequest.user => requester
