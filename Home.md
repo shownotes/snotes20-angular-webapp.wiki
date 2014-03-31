@@ -8,4 +8,4 @@
   * [Import](Import)
 * Other
   * [Remaing of episodes](renaming)
-  * [Document Content](doc-content) (=> publications)
+  * [Document Content](Document-Content) (=> publications)
