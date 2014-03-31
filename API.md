@@ -1,6 +1,3 @@
-# snotes20
-## API
-
 ### `/api/users`
 * `/?q=search_query`
   * Supported: `GET` `POST`
