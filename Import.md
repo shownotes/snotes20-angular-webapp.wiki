@@ -1,20 +1,20 @@
 ### Source
-* adds
+* **adds**
   * episode
   * podcast
-* deletes
+* **deletes**
   * episode
   * podcast
-* changes
+* **changes**
   * episode
   * podcast
 
 ### snotes20
-* deletes
+* **deletes**
   * episode
   * podcast
-* changes
+* **changes**
   * episode
   * podcast
-* adds
+* **adds**
   * all good, we do not sync back
