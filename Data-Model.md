@@ -35,3 +35,4 @@
 * +episode.deleted
 * +podcast.deleted
 * PublicationRequest.user => requester
+* PublicationRequest depends on Episode, not Document
