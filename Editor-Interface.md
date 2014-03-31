@@ -2,8 +2,8 @@
 {
   "name": "ep",
   "humanName": "Etherpad",
-  "userUrl": "https://ep.shownot.es/p/",
-  "apiUrl": "https://ep.shownot.es/sapi/"
+  "userurl": "https://ep.shownot.es/p/",
+  "apiurl": "https://ep.shownot.es/sapi/"
 }
 ```
 
@@ -11,4 +11,5 @@
 * `/document`
   * Supported: `GET` `POST` `DELETE`
 
-### missing: sessions. OAuth?
+### missing: snotes20<=>editor auth
+### missing: user sessions. OAuth?
