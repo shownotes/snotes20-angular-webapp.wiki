@@ -8,7 +8,7 @@ Episode numbers change frequently in the real world:
 * e.g. `wrint-20130511a`
 * primary-key, not changeable
 
-### Episode.number
+### `Episode.number`
 * changeable
 * e.g. `232`
 
