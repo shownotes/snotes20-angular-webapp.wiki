@@ -1,5 +1,3 @@
-# snotes20
-## Permissions
 ```json
 {
   "type": "",
