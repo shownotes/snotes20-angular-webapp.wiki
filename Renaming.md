@@ -1,17 +1,17 @@
-Rename-Problematik 
-Eine Sendungsnummer kann sich leicht ändern, z.B.: falsche Nummer bein Erstellen, podcaster ordnet Episoden um, Nummer beim Shownoten noch nicht bekannt. 
+Episode numbers change frequently in the real world:
+* wrong number when creating the episode
+* podcaster changed the episode order
+* number not known while shownoting
 
-Document.name
-  * auto-generiert 
-  * z.B.: wrint-20130511a 
-  * primary-key und damit fix 
+### `Document.name`
+* auto-generated 
+* e.g. `wrint-20130511a`
+* primary-key, not changeable
 
-Sendung.number
-  * beliebig änderbar 
-  * z.B.: "232" 
-  * Kombiniert mit Podcast 
-    slug für URL 
+### Episode.number
+* changeable
+* e.g. `232`
 
-Valide URLs: 
-  * /doc/wrint-20130511a 
-  * /wrint/232
+### Resulting URLs
+* `/doc/wrint-20130511a`, directly to the document
+* `/wrint/232`, **internal** redirect to the document
