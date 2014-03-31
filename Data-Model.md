@@ -1,3 +1,5 @@
+![](http://i.imgur.com/udiKiKp.png)
+
 ### ToDo
 * wann hat ein user editiert?
 * podcaster vs. user
