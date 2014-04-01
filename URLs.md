@@ -1,8 +1,11 @@
+### General
 * `/`
   * live list
 * `/about`
 * `/help`
 * `/contact`
+
+### Documents
 * `/archive`
   * list of all episodes for which a document has been created
   * loads of links to `/:podcast/:episode`
@@ -17,6 +20,8 @@
 * `/:podcast/:number`
   * a) a document exists => internal redirect to `/doc/:name`
   * b) no doucment exists => offer the user to create one
+
+### Admin
 * `/status`
   * currently active documents
   * number of online users
