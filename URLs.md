@@ -23,7 +23,7 @@
   * list of all episodes inside the given podcast which have a document
 * `/:podcast/:number`
   * a) a document exists => internal redirect to `/doc/:name`
-  * b) no doucment exists => offer the user to create one
+  * b) no document exists => offer the user to create one
 
 ### Admin
 * `/admin/status`
