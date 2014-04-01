@@ -18,7 +18,8 @@
 * `/status`
   * currently active documents
   * number of online users
-  * number of publication requests
+  * open publication requests
+  * newest publications
   * ???
 * `/admin`
   * administration interface
