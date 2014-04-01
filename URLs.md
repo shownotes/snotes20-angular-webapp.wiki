@@ -8,6 +8,8 @@
   * loads of links to `/:podcast/:episode`
 * `/doc/:name`
   * readonly view of an document
+* `/doc/:name/p/:num`
+  * same as `/doc/:name`, but a permalink for one publication
 * `/doc/:name/edit`
   * edit view of an document
 * `/:podcast`
