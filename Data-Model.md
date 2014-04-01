@@ -1,4 +1,4 @@
-![](http://i.imgur.com/udiKiKp.png)
+![](http://i.imgur.com/l6epKow.png)
 
 ### ToDo
 * wann hat ein user editiert?
@@ -36,3 +36,6 @@
 * +podcast.deleted
 * PublicationRequest.user => requester
 * PublicationRequest depends on Episode, not Document
+
+#### 1.8
+* nothing yet
