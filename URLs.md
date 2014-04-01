@@ -47,6 +47,7 @@
     * episodes
     * groups
     * publications
-* `/admin/createDoc`
+* `/admin/doc`
+  * edit and create documents
 * `/admin/publicationRequests`
 * `/intern`
