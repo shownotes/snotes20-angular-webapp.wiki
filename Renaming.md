@@ -3,13 +3,16 @@ Episode numbers change frequently in the real world:
 * podcaster changed the episode order
 * number not known while shownoting
 
+Which means the episode number cannot be used as an identifier nor can the document name depend on it.
+
 ### `Document.name`
 * auto-generated 
-* e.g. `wrint-20130511a`
 * primary-key, not changeable
+* e.g. `wrint-20130511a`
 
 ### `Episode.number`
-* changeable
+* user-generated
+* normal attribute, changeable
 * e.g. `232`
 
 ### Resulting URLs
