@@ -49,3 +49,4 @@
     * publications
 * `/admin/createDoc`
 * `/admin/publicationRequests`
+* `/intern`
