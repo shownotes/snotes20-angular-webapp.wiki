@@ -37,6 +37,7 @@
   * number of online users
   * open publication requests
   * newest publications
+  * status of other systems (e.g. editor)
   * ???
 * `/admin/:tab`
   * administration interface
