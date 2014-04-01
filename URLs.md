@@ -5,6 +5,10 @@
 * `/help`
 * `/contact`
 
+### Users
+* `/user/profile`
+* `/user/activate/:token`
+
 ### Documents
 * `/archive`
   * list of all episodes for which a document has been created
