@@ -1,10 +1,11 @@
 ![](http://i.imgur.com/l6epKow.png)
 
 ### ToDo
-* wann hat ein user editiert?
-* podcaster vs. user
+* when did a user open/edit a document?
+* (podcaster vs. user)
 * user <=> note
-* hörsuppe löscht etwas => ?
+* source deletes something?
+* requesting podcasts, episodes
 
 ### Changelog
 
