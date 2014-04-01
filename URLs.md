@@ -22,13 +22,13 @@
   * b) no doucment exists => offer the user to create one
 
 ### Admin
-* `/status`
+* `/admin/status`
   * currently active documents
   * number of online users
   * open publication requests
   * newest publications
   * ???
-* `/admin`
+* `/admin/:tab`
   * administration interface
   * tabs
     * users
