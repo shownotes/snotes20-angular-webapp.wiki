@@ -15,6 +15,11 @@
 * `/:podcast/:number`
   * a) a document exists => internal redirect to `/doc/:name`
   * b) no doucment exists => offer the user to create one
+* `/status`
+  * currently active documents
+  * number of online users
+  * number of publication requests
+  * ???
 * `/admin`
   * administration interface
   * tabs
