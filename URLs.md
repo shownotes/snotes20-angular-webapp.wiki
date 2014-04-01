@@ -15,7 +15,9 @@
   * loads of links to `/:podcast/:episode`
 * `/doc/:name`
   * readonly view of an document
-  * newest publication
+  * content
+    * a) a publication exists => newest publication
+    * b) no publications exists => live view
   * dropdown for older publications
   * review interface for new publications (+diff)
 * `/doc/:name/p/:num`
