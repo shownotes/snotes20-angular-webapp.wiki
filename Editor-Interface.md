@@ -1,15 +1,22 @@
+* All **api-communication** (creating new documents, transfer document content, ...) is done via a HTTPS-API. Note that SSL is mandatory.
+* The **user-communication** (editing documents) is handled directly by the editor. Sessions are handled by OAuth.
+
 ```javascript
 {
   "name": "ep",
   "humanName": "Etherpad",
+  "secret": "",
   "userurl": "https://ep.shownot.es/p/",
   "apiurl": "https://ep.shownot.es/sapi/"
 }
 ```
 
 ### HTTP-API
+All requests must have the `secret` in the `X-SNOTES-SECRET`-header.
+
+#### Endpoints
 * `/document`
   * Supported: `GET` `POST` `DELETE`
 
-### missing: snotes20<=>editor auth
-### missing: user sessions. OAuth?
+### User sessions
+**todo**
