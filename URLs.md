@@ -11,10 +11,14 @@
   * loads of links to `/:podcast/:episode`
 * `/doc/:name`
   * readonly view of an document
+  * newest publication
+  * dropdown for older publications
+  * review interface for new publications (+diff)
 * `/doc/:name/p/:num`
   * same as `/doc/:name`, but a permalink for one publication
 * `/doc/:name/edit`
   * edit view of an document
+  * chat, userlist, editor
 * `/:podcast`
   * list of all episodes inside the given podcast which have a document
 * `/:podcast/:number`
