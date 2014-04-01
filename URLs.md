@@ -15,3 +15,14 @@
 * `/:podcast/:number`
   * a) a document exists => internal redirect to `/doc/:name`
   * b) no doucment exists => offer the user to create one
+* `/admin`
+  * administration interface
+  * tabs
+    * users
+    * documents
+    * podcasts
+    * episodes
+    * groups
+    * publications
+* `/admin/createDoc`
+* `/admin/publicationRequests`
