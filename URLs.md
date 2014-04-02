@@ -55,13 +55,13 @@
     * publications
 * `/admin/doc`
   * edit and create documents
-  * episode
-  * permissions
-  * group
-  * editor
-  * chat messages
-  * last edit, last access
-  * publications
+    * episode
+    * permissions
+    * group
+    * editor
+    * chat messages
+    * last edit, last access
+    * publications
 * `/admin/todo`
   * open publication requests
   * episodes which have a document, but no publication
