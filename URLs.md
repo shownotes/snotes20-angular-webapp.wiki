@@ -7,7 +7,12 @@
 
 ### Users
 * `/user/profile`
+  * tabs
+    * general: password, color-picker, email
+    * SMS: empty, for now.
 * `/user/activate/:token`
+  * a) token is valid
+  * b) token is invalid
 
 ### Documents
 * `/archive`
@@ -25,6 +30,7 @@
 * `/doc/:name/edit`
   * edit view of an document
   * chat, userlist, editor
+  * layout like current etherpad
 * `/:podcast`
   * list of all episodes inside the given podcast which have a document
 * `/:podcast/:number`
@@ -50,5 +56,7 @@
     * publications
 * `/admin/doc`
   * edit and create documents
-* `/admin/publicationRequests`
+* `/admin/todo`
+  * open publication requests
+  * episodes which have a document, but no publication
 * `/intern`
