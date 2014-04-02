@@ -7,9 +7,8 @@
 
 ### Users
 * `/user/profile`
-  * tabs
-    * general: password, color-picker, email
-    * SMS: empty, for now.
+  * tabs general: password, color-picker, email
+  * tabs SMS: empty, for now.
 * `/user/activate/:token`
   * a) token is valid
   * b) token is invalid
@@ -56,6 +55,13 @@
     * publications
 * `/admin/doc`
   * edit and create documents
+  * episode
+  * permissions
+  * group
+  * editor
+  * chat messages
+  * last edit, last access
+  * publications
 * `/admin/todo`
   * open publication requests
   * episodes which have a document, but no publication
