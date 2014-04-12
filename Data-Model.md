@@ -7,6 +7,7 @@
 * source deletes something?
 * requesting podcasts, episodes
 * aliases for podcast slug
+* regular episodes
 
 ### Changelog
 
