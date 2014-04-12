@@ -6,6 +6,7 @@
 * user <=> note
 * source deletes something?
 * requesting podcasts, episodes
+* aliases for podcast slug
 
 ### Changelog
 
