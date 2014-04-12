@@ -4,7 +4,6 @@
 * when did a user open/edit a document?
 * (podcaster vs. user)
 * user <=> note
-* source deletes something?
 * requesting podcasts, episodes
 * aliases for podcast slug
 * regular episodes
