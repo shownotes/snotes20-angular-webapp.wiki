@@ -34,8 +34,11 @@
 * `/:podcast`
   * list of all episodes inside the given podcast which have a document
 * `/:podcast/:number`
-  * a) a document exists => internal redirect to `/doc/:name`
+  * a) a document exists => **internal** redirect to `/doc/:name`
   * b) no document exists => offer the user to create one
+
+### Podcast
+* something to request podcasts..
 
 ### Admin
 * `/admin/status`
@@ -44,6 +47,7 @@
   * open publication requests
   * newest publications
   * status of other systems (e.g. editor)
+  * sync status
   * ???
 * `/admin/:tab`
   * administration interface
