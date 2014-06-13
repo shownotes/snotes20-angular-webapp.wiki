@@ -3,8 +3,9 @@
 
 ```javascript
 {
-  "name": "ep",
-  "humanName": "Etherpad",
+  "type": "etherpad", // linked to a class
+  "nickname": "ep",   // used as DB-key for documents
+  "humanName": "Etherpad", // displayed in dropdown-boxes and so on
   "secret": "",
   "userurl": "https://ep.shownot.es/p/",
   "apiurl": "https://ep.shownot.es/sapi/"
