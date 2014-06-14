@@ -4,6 +4,8 @@
 * `/about`
 * `/help`
   * => "/schreiben" aus conf_009
+* `/help/tags`
+  * alle verwendenten Tags und eine Beschreibung als Tabelle
 * `/contact`
 
 ### Users
