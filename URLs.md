@@ -12,6 +12,9 @@
 * `/user/profile`
   * tabs general: password, color-picker, email
   * tabs SMS: empty, for now.
+* `/user/upgrade`
+  * shown on 1st login into new system
+  * enter new password
 * `/user/activate/:token`
   * a) token is valid
   * b) token is invalid
@@ -21,22 +24,22 @@
   * list of all episodes for which a document has been created
   * loads of links to `/:podcast/:episode`
 * `/doc/:name`
+  * edit view of an document
+  * chat, userlist, editor
+  * layout like current etherpad
+* `/doc/:name/readonly/p/:num`
+  * same as `/doc/:name`, but a permalink for one publication
+* `/doc/:name/readonly`
   * readonly view of an document
   * content
     * a) a publication exists => newest publication
     * b) no publications exists => live view
   * dropdown for older publications
   * review interface for new publications (+diff)
-* `/doc/:name/p/:num`
-  * same as `/doc/:name`, but a permalink for one publication
-* `/doc/:name/edit`
-  * edit view of an document
-  * chat, userlist, editor
-  * layout like current etherpad
 * `/:podcast`
   * list of all episodes inside the given podcast which have a document
 * `/:podcast/:number`
-  * a) a document exists => **internal** redirect to `/doc/:name`
+  * a) a document exists => **internal** redirect to `/doc/:name/readonly`
   * b) no document exists => offer the user to create one
 
 ### Podcast
