@@ -18,6 +18,12 @@
 * `/user/activate/:token`
   * a) token is valid
   * b) token is invalid
+* `/profile/:username`
+  * username
+  * color
+  * last online time
+  * socials
+  * recently edited episodes/documents
 
 ### Documents
 * `/archive`
