@@ -8,14 +8,6 @@
   - [ ] html
   - [ ] js
   - [ ] backend
-* `/user/profile` (private)
-  - [x] html
-  - [ ] js
-  - [ ] backend
-* `/profile/:username` (public)
-  - [x] html
-  - [ ] js
-  - [ ] backend
 * `/user/upgrade`
   - [x] html
   - [ ] js
@@ -30,3 +22,11 @@
   - [x] html
 * `/rules`
   - [x] html
+* `/user/profile` (private)
+  - [x] html
+  - [x] js
+  - [x] backend
+* `/profile/:username` (public)
+  - [x] html
+  - [x] js
+  - [x] backend
