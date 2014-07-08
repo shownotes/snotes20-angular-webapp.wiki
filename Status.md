@@ -1,3 +1,5 @@
+## TODO
+
 * `/`
   - [ ] html
   - [ ] js
@@ -6,8 +8,6 @@
   - [ ] html
   - [ ] js
   - [ ] backend
-* `/rules`
-  - [x] html
 * `/user/profile` (private)
   - [x] html
   - [ ] js
@@ -20,9 +20,13 @@
   - [x] html
   - [ ] js
   - [ ] backend
-* `/user/registration`
-  - [x] html
 * `/user/activate/:token`
   - [x] html
   - [ ] js
   - [ ] backend
+
+## Done
+* `/user/registration`
+  - [x] html
+* `/rules`
+  - [x] html
