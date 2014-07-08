@@ -16,6 +16,18 @@
   - [ ] html
   - [x] js
   - [x] backend
+* `/admin/todo`
+  - [ ] html
+  - [ ] js
+  - [ ] backend
+* `/:podcast`
+  - [ ] html
+  - [ ] js
+  - [ ] backend
+* `/archive`
+  - [ ] html
+  - [ ] js
+  - [ ] backend
 
 ## Done
 * `/user/registration`
