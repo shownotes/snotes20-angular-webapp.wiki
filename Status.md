@@ -10,7 +10,7 @@
   - [ ] backend
 * `/user/upgrade`
   - [x] html
-  - [ ] js
+  - [x] js
   - [ ] backend
 * `/user/pwreset`
   - [ ] html
