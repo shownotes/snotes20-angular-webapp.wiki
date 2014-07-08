@@ -12,10 +12,6 @@
   - [x] html
   - [ ] js
   - [ ] backend
-* `/user/activate/:token`
-  - [x] html
-  - [ ] js
-  - [ ] backend
 
 ## Done
 * `/user/registration`
@@ -27,6 +23,10 @@
   - [x] js
   - [x] backend
 * `/profile/:username` (public)
+  - [x] html
+  - [x] js
+  - [x] backend
+* `/user/activate/:username/:token`
   - [x] html
   - [x] js
   - [x] backend
