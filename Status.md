@@ -12,6 +12,10 @@
   - [x] html
   - [ ] js
   - [ ] backend
+* `/user/pwreset`
+  - [ ] html
+  - [x] js
+  - [x] backend
 
 ## Done
 * `/user/registration`
