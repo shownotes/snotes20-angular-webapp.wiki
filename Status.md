@@ -20,6 +20,10 @@
   - [ ] html
   - [ ] js
   - [ ] backend
+* `/admin/importstatus`
+  - [ ] html
+  - [ ] js
+  - [ ] backend
 * `/:podcast`
   - [ ] html
   - [ ] js
