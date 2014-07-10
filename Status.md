@@ -8,10 +8,6 @@
   - [ ] html
   - [ ] js
   - [ ] backend
-* `/user/upgrade`
-  - [x] html
-  - [x] js
-  - [ ] backend
 * `/user/pwreset`
   - [ ] html
   - [x] js
@@ -41,3 +37,4 @@
 * `/user/profile` (private)
 * `/profile/:username` (public)
 * `/user/activate/:username/:token`
+* `/user/upgrade`
