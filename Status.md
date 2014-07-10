@@ -16,6 +16,8 @@
   - [ ] html
   - [x] js
   - [x] backend
+* `/impressum`
+  - [ ] html
 * `/admin/todo`
   - [ ] html
   - [ ] js
