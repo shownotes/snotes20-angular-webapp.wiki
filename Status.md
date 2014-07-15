@@ -33,7 +33,6 @@
 
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
-* https://github.com/Jimdo/angular-spectrum-colorpicker/pull/9
 
 ## Done
 * `/user/registration`
