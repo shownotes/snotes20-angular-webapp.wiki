@@ -1,5 +1,6 @@
 ## TODO
 
+* redirect after login
 * `/`
   - [ ] html
   - [ ] js
