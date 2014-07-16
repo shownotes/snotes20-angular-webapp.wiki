@@ -2,7 +2,7 @@
 
 * redirect after login
 * `/`
-  - [ ] html
+  - [x] html
   - [ ] js
   - [x] backend
 * `/doc/:name`
@@ -21,10 +21,13 @@
   - [ ] backend
 * `/admin/importstatus`
   - [ ] html
-  - [ ] js
-  - [ ] backend
+  - [x] js
+  - [x] backend
 * `/:podcast`
   - [ ] html
+  - [ ] js
+  - [ ] backend
+* `/:podcast/:episode` (== doc-view)
   - [ ] js
   - [ ] backend
 * `/archive`
