@@ -1,6 +1,7 @@
 ## TODO
 
 * redirect after login
+* redirect after activation
 * `/`
   - [x] html
   - [ ] js
