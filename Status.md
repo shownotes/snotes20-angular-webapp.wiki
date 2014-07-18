@@ -7,7 +7,7 @@
   - [ ] js
   - [x] backend
 * `/doc/:name`
-  - [ ] html
+  - [x] html
   - [ ] js
   - [ ] backend
 * `/user/pwreset`
