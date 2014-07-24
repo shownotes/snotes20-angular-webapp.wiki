@@ -4,7 +4,7 @@
 * redirect after activation
 * `/`
   - [x] html
-  - [ ] js
+  - [x] js
   - [x] backend
 * `/doc/:name`
   - [x] html
@@ -20,21 +20,21 @@
   - [ ] html
   - [ ] js
   - [ ] backend
-* `/admin/importstatus`
-  - [ ] html
-  - [x] js
-  - [x] backend
-* `/:podcast`
-  - [ ] html
-  - [ ] js
-  - [ ] backend
-* `/:podcast/:episode` (== doc-view)
-  - [ ] js
-  - [ ] backend
 * `/archive`
   - [ ] html
   - [ ] js
   - [ ] backend
+* `/:podcast`
+  - [ ] html
+  - [ ] js
+  - [ ] backend
+* `/admin/importstatus`
+  - [ ] html
+  - [x] js
+  - [x] backend
+* `/:podcast/:episode` (== doc-view)
+  - [ ] js
+  - [x] backend
 
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
