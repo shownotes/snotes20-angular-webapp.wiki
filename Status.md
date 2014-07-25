@@ -1,9 +1,14 @@
 ## TODO
-* redirect after activation
+* favicon
 * `/doc/:name`
-  - [x] html
-  - [ ] js
-  - [ ] backend
+  * edit-view
+    - [x] html
+    - [ ] js
+    - [ ] backend
+  * readonly-view
+    - [ ] html
+    - [ ] js
+    - [ ] backend
 * `/impressum`
   - [ ] html
 * `/admin/todo`
