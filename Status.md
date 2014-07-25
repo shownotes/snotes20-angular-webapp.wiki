@@ -1,19 +1,9 @@
 ## TODO
-
-* redirect after login
 * redirect after activation
-* `/`
-  - [x] html
-  - [x] js
-  - [x] backend
 * `/doc/:name`
   - [x] html
   - [ ] js
   - [ ] backend
-* `/user/pwreset`
-  - [ ] html
-  - [x] js
-  - [x] backend
 * `/impressum`
   - [ ] html
 * `/admin/todo`
@@ -46,3 +36,5 @@
 * `/profile/:username` (public)
 * `/user/activate/:username/:token`
 * `/user/upgrade`
+* `/user/pwreset`
+* `/`
