@@ -5,6 +5,7 @@
   * chat-schatten
   * shownoter/podcaster-forms umbrechen wenn zu klein
 * `/user/registration` & pw-reset-confirm-text in der sidebar
+* startseite disabled buttons
 * `/doc/:name`
   * edit-view
     - [x] html
