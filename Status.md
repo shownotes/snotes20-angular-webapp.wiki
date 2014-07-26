@@ -9,6 +9,10 @@
     - [ ] html
     - [ ] js
     - [ ] backend
+* `/doc/:name/publish`
+  - [ ] html
+  - [ ] js
+  - [ ] backend
 * `/impressum`
   - [ ] html
 * `/admin/todo`
