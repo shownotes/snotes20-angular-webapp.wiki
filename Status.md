@@ -1,5 +1,10 @@
 ## TODO
 * favicon
+* print css
+* doc-view
+  * chat-schatten
+  * shownoter/podcaster-forms umbrechen wenn zu klein
+* `/user/registration` & pw-reset-confirm-text in der sidebar
 * `/doc/:name`
   * edit-view
     - [x] html
