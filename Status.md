@@ -38,6 +38,9 @@
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
 
+## Ideen
+* link blacklist
+
 ## Done
 * `/user/registration`
 * `/rules`
