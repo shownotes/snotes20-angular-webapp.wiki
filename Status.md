@@ -1,5 +1,4 @@
 ## TODO
-* favicon
 * print css
 * doc-view
   * chat-schatten
