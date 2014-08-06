@@ -1,9 +1,7 @@
 ## TODO
 * print css
 * doc-view
-  * chat-schatten
   * shownoter/podcaster-forms umbrechen wenn zu klein
-* `/user/registration` & pw-reset-confirm-text in der sidebar
 * startseite disabled buttons
 * `/doc/:name`
   * edit-view
@@ -11,15 +9,13 @@
     - [ ] js
     - [ ] backend
   * readonly-view
-    - [ ] html
+    - [x] html
     - [ ] js
     - [ ] backend
 * `/doc/:name/publish`
-  - [ ] html
+  - [x] html
   - [ ] js
   - [ ] backend
-* `/impressum`
-  - [ ] html
 * `/admin/todo`
   - [ ] html
   - [ ] js
@@ -47,6 +43,7 @@
 * link blacklist
 
 ## Done
+* `/impressum`
 * `/user/registration`
 * `/rules`
 * `/user/profile` (private)
