@@ -21,11 +21,11 @@
   - [ ] js
   - [ ] backend
 * `/archive`
-  - [ ] html
+  - [x] html
   - [ ] js
   - [ ] backend
 * `/:podcast`
-  - [ ] html
+  - [x] html
   - [ ] js
   - [ ] backend
 * `/admin/importstatus`
