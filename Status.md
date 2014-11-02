@@ -1,4 +1,6 @@
 ## TODO
+* epl
+  * fira mono
 * print css
 * doc-view
   * shownoter/podcaster-forms umbrechen wenn zu klein
