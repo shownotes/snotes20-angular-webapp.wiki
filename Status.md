@@ -14,7 +14,7 @@
 * doc-view: change history
 * edit podcast
 * `/admin/importstatus`
-* `/admin/todo`: suche
+* `/admin/sigh`: suche
 
 ### luto
 * epl
