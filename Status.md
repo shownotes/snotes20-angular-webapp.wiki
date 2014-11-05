@@ -1,17 +1,26 @@
+
 ## TODO
-* epl
-  * fira mono
-* print css
+
+### gurki
+* chat
 * checkboxes stylen
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
+* donate layout http://i.imgur.com/jXqgLof.png
+* print css
 * faq antworten
 * datenschutz
-* donate layout http://i.imgur.com/jXqgLof.png
 * sichten: url für cover
-* doc-view
-  * shownoter/podcaster-forms umbrechen wenn zu klein
-  * podcaster change history
-* startseite disabled buttons
+* doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
+* startseite disabled buttons style
+* doc-view: change history
+* edit podcast
+* `/admin/importstatus`
+* `/admin/todo`
+
+### luto
+* epl
+  * fira mono
+* doc-view: change history
 * `/doc/:name`
   * edit-view
     - [ ] js
@@ -23,7 +32,6 @@
   - [ ] js
   - [ ] backend
 * `/admin/todo`
-  - [ ] html
   - [ ] js
   - [ ] backend
 * `/archive`
@@ -32,12 +40,9 @@
 * `/:podcast`
   - [ ] js
   - [ ] backend
-* `/admin/importstatus`
-  - [ ] html
 * `/:podcast/:episode` (== doc-view)
   - [ ] js
 * edit podcast
-  - [ ] html
   - [ ] js
   - [ ] backend
 
