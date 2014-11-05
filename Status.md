@@ -1,6 +1,6 @@
 ## TODO
 
-### gurki
+### kai
 * chat
 * checkboxes stylen
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
