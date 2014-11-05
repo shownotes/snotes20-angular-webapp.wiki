@@ -39,6 +39,8 @@
 * `/:podcast/:episode` (== doc-view)
   - [ ] js
   - [x] backend
+* `/faq`
+  - [ ] js
 
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
