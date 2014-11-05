@@ -5,7 +5,7 @@
 * checkboxes stylen
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
 * donate layout http://i.imgur.com/jXqgLof.png
-* podcaster liste umbrechen wenn du lang: http://i.imgur.com/xb0Y7Qa.png
+* podcaster-liste: `x` nicht in nächste zeile umbrechen 
 * startseite disabled buttons style
 * doc-view: change history
 * faq antworten
