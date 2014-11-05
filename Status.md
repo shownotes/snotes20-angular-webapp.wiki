@@ -2,7 +2,7 @@
 * epl
   * fira mono
 * print css
-* checkboxes im chrome
+* checkboxes stylen
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
 * faq antworten
 * datenschutz
