@@ -14,15 +14,12 @@
 * startseite disabled buttons
 * `/doc/:name`
   * edit-view
-    - [x] html
     - [ ] js
     - [ ] backend
   * readonly-view
-    - [x] html
     - [ ] js
     - [ ] backend
 * `/doc/:name/publish`
-  - [x] html
   - [ ] js
   - [ ] backend
 * `/admin/todo`
@@ -30,20 +27,20 @@
   - [ ] js
   - [ ] backend
 * `/archive`
-  - [x] html
   - [ ] js
   - [ ] backend
 * `/:podcast`
-  - [x] html
   - [ ] js
   - [ ] backend
 * `/admin/importstatus`
   - [ ] html
-  - [x] js
-  - [x] backend
 * `/:podcast/:episode` (== doc-view)
   - [ ] js
   - [x] backend
+* edit podcast
+  - [ ] html
+  - [ ] js
+  - [ ] backend
 
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
