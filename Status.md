@@ -7,8 +7,10 @@
 * faq antworten
 * datenschutz
 * donate layout http://i.imgur.com/jXqgLof.png
+* sichten: url für cover
 * doc-view
   * shownoter/podcaster-forms umbrechen wenn zu klein
+  * podcaster change history
 * startseite disabled buttons
 * `/doc/:name`
   * edit-view
