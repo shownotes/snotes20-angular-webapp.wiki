@@ -5,16 +5,16 @@
 * checkboxes stylen
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
 * donate layout http://i.imgur.com/jXqgLof.png
-* print css
+* startseite disabled buttons style
+* doc-view: change history
 * faq antworten
 * datenschutz
 * sichten: url für cover
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
-* startseite disabled buttons style
-* doc-view: change history
 * edit podcast
 * `/admin/importstatus`
 * `/admin/sigh`: suche
+* print css
 
 ### luto
 * epl
