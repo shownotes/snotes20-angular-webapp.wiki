@@ -5,6 +5,7 @@
 * checkboxes im chrome
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
 * faq antworten
+* datenschutz
 * donate layout http://i.imgur.com/jXqgLof.png
 * doc-view
   * shownoter/podcaster-forms umbrechen wenn zu klein
