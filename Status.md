@@ -4,6 +4,8 @@
 * print css
 * checkboxes im chrome
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
+* faq antworten
+* donate layout http://i.imgur.com/jXqgLof.png
 * doc-view
   * shownoter/podcaster-forms umbrechen wenn zu klein
 * startseite disabled buttons
@@ -39,8 +41,6 @@
 * `/:podcast/:episode` (== doc-view)
   - [ ] js
   - [x] backend
-* `/faq`
-  - [ ] js
 
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
