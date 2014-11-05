@@ -36,7 +36,6 @@
   - [ ] html
 * `/:podcast/:episode` (== doc-view)
   - [ ] js
-  - [x] backend
 * edit podcast
   - [ ] html
   - [ ] js
