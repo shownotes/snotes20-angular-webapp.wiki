@@ -3,6 +3,7 @@
   * fira mono
 * print css
 * checkboxes im chrome
+* colorpicker button stylen http://i.imgur.com/89wk8iR.png
 * doc-view
   * shownoter/podcaster-forms umbrechen wenn zu klein
 * startseite disabled buttons
