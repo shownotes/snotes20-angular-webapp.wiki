@@ -2,6 +2,7 @@
 * epl
   * fira mono
 * print css
+* checkboxes im chrome
 * doc-view
   * shownoter/podcaster-forms umbrechen wenn zu klein
 * startseite disabled buttons
