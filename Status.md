@@ -24,9 +24,6 @@
   * fira mono
 * doc-view: change history
 * `/doc/:name`
-  * edit-view
-    - [ ] js
-    - [ ] backend
   * readonly-view
     - [ ] js
     - [ ] backend
@@ -45,6 +42,9 @@
 * `/:podcast/:episode` (== doc-view)
   - [ ] js
 * edit podcast
+  - [ ] js
+  - [ ] backend
+* edit episode
   - [ ] js
   - [ ] backend
 
