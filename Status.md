@@ -2,7 +2,6 @@
 
 ### kai
 * chat
-* colorpicker button stylen http://i.imgur.com/89wk8iR.png **(später)**
 * donate layout http://i.imgur.com/jXqgLof.png
 * startseite: sendungen von gestern kennzeichnen, class `past`
 * abfrage nach episoden slug/nummer beim dokument-erstellen
@@ -15,6 +14,7 @@
 * `/admin/sigh`: suche
 * readonly-view noch einmal optisch anpassen
 * print css **(später)**
+* colorpicker button stylen http://i.imgur.com/89wk8iR.png **(später)**
 
 ### luto
 * epl
