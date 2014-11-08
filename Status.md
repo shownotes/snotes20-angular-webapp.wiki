@@ -10,9 +10,9 @@
 * datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
-* `/admin/importstatus`
 * `/admin/sigh`: suche
 * readonly-view noch einmal optisch anpassen
+* `/admin/importstatus` **(später)**
 * print css **(später)**
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png **(später)**
 
