@@ -48,6 +48,7 @@
 * `/admin/importstatus`
 * print css
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
+* suche textfeld mobile (ausklappen? verlinken?)
 
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
