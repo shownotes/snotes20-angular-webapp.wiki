@@ -7,6 +7,7 @@
 * donate layout http://i.imgur.com/jXqgLof.png
 * podcaster-liste: `x` nicht in nächste zeile umbrechen 
 * sighting number
+* startseite: sendungen von gestern kennzeichnen, class `past`
 * abfrage nach episoden slug/nummer beim dokument-erstellen
 * startseite disabled buttons style
 * doc-view: change history
