@@ -24,17 +24,12 @@
 * `/doc/:name/publish`
   - [ ] js
   - [ ] backend
-* `/admin/todo`
-  - [ ] js
-  - [ ] backend
 * `/archive`
   - [ ] js
   - [ ] backend
 * `/:podcast`
   - [ ] js
   - [ ] backend
-* `/:podcast/:episode` (== doc-view)
-  - [ ] js
 * edit podcast
   - [ ] js
   - [ ] backend
