@@ -1,17 +1,15 @@
 ## #pppw14b-TODO
 
 ### kai
-* chat
-* donate layout http://i.imgur.com/jXqgLof.png
-* startseite: sendungen von gestern kennzeichnen, class `past`
-* abfrage nach episoden slug/nummer beim dokument-erstellen
+* startseite: layout für nummer eingeben
+* doc-view: userlist
 * doc-view: change history
 * faq antworten
 * datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
-* `/admin/sigh`: suche
 * readonly-view noch einmal optisch anpassen
+* donate layout http://i.imgur.com/jXqgLof.png
 
 ### luto
 * epl
@@ -21,7 +19,7 @@
   * readonly-view
     - [ ] js
     - [ ] backend
-* `/doc/:name/publish`
+* `/doc/:name/sigh`
   - [ ] js
   - [ ] backend
 * `/archive`
