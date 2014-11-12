@@ -9,7 +9,7 @@
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
 * readonly-view noch einmal optisch anpassen
-* donate layout http://i.imgur.com/jXqgLof.png
+* donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
 
 ### luto
 * epl
