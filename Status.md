@@ -3,6 +3,7 @@
 ### kai
 * startseite: layout für nummer eingeben
 * doc-view: userlist
+* RawPodcaster => Podcaster (sigh)
 * faq antworten
 * datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
