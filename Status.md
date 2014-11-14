@@ -3,7 +3,6 @@
 ### kai
 * startseite: layout für nummer eingeben
 * doc-view: userlist
-* doc-view: change history
 * faq antworten
 * datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
