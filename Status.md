@@ -12,9 +12,6 @@
 * donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
 
 ### luto
-* epl
-  * fira mono
-* doc-view: change history
 * `/doc/:name`
   * readonly-view
     - [ ] js
@@ -42,6 +39,7 @@
 * print css
 * colorpicker button stylen http://i.imgur.com/89wk8iR.png
 * suche textfeld mobile (ausklappen? verlinken?)
+* doc-view: podcaster change history
 
 ## Blockers
 * https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
