@@ -6,6 +6,7 @@
 * RawPodcaster => Podcaster (sigh)
 * faq antworten
 * readonly-link in /edit
+* last/next-episode link in readonly (wolln wir das?)
 * datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
