@@ -5,6 +5,7 @@
 * doc-view: userlist
 * RawPodcaster => Podcaster (sigh)
 * faq antworten
+* readonly-link in /edit
 * datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
