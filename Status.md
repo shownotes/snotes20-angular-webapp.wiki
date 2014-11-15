@@ -6,6 +6,7 @@
 * RawPodcaster => Podcaster (sigh)
 * faq antworten
 * readonly-link in /edit
+* pwreset layout http://i.imgur.com/HK1pKK9.png
 * last/next-episode link in readonly (wolln wir das?)
 * datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
