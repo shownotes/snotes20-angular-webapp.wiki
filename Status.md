@@ -5,7 +5,7 @@
 * readonly-link in /edit
 * readonly-view
   * noch einmal optisch anpassen
-  * besseres/überhaupt layout für die publication-liste (inkl. "die schaust du gerade an", fett?)
+  * besseres/überhaupt layout für die publication-liste (inkl. der aktuell angezeigten, fett?)
   * flattr-button
   * last/next-episode link in readonly (wolln wir das?)
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
