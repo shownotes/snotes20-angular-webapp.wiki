@@ -3,10 +3,13 @@
 ### kai
 * RawPodcaster => Podcaster (sigh)
 * readonly-link in /edit
-* last/next-episode link in readonly (wolln wir das?)
+* readonly-view
+  * noch einmal optisch anpassen
+  * besseres/überhaupt layout für die publication-liste (inkl. "die schaust du gerade an", fett?)
+  * flattr-button
+  * last/next-episode link in readonly (wolln wir das?)
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
-* readonly-view noch einmal optisch anpassen
 * donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
 * datenschutz
 
