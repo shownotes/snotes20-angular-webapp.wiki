@@ -1,18 +1,14 @@
 ## #pppw14b-TODO
 
 ### kai
-* startseite: layout für nummer eingeben
-* doc-view: userlist
 * RawPodcaster => Podcaster (sigh)
-* faq antworten
 * readonly-link in /edit
-* pwreset layout http://i.imgur.com/HK1pKK9.png
 * last/next-episode link in readonly (wolln wir das?)
-* datenschutz
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
 * readonly-view noch einmal optisch anpassen
 * donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
+* datenschutz
 
 ### luto
 * `/doc/:name`
