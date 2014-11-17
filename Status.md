@@ -2,6 +2,7 @@
 
 ### kai
 * RawPodcaster => Podcaster (sigh)
+* report-button mit single-line freitext (in readonly? edit? beides?) 
 * readonly-link in /edit
 * readonly-view
   * noch einmal optisch anpassen
