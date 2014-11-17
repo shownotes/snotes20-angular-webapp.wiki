@@ -8,6 +8,7 @@
   * besseres/überhaupt layout für die publication-liste (inkl. der aktuell angezeigten, fett?)
   * flattr-button
   * last/next-episode link in readonly (wolln wir das?)
+  * vorläufige veröffentlichung kennzeichnen (mit banner wenn ausgewählt und in pub-liste)
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
 * donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
