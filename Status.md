@@ -36,6 +36,7 @@
   - [ ] js
   - [ ] backend
 * footer automatisch auf allen unterseiten
+* funktionierende ankerlinks
 
 ## Später
 * link blacklist
