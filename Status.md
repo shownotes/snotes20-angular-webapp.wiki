@@ -18,6 +18,7 @@
 * datenschutz
 
 ### luto
+* chat: nachrichten falsche reihenfolge bei init-load
 * `/doc/:name`
   * readonly-view
     - [ ] js
