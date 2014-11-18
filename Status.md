@@ -11,6 +11,9 @@
   * vorläufige veröffentlichung kennzeichnen (mit banner wenn ausgewählt und in pub-liste)
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
+* chat
+  * textbox zu klein
+  * wrapping bei langen singeline nachrichten
 * donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
 * datenschutz
 
