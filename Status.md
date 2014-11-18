@@ -3,6 +3,7 @@
 ### kai
 * RawPodcaster => Podcaster (sigh)
 * readonly-link in /edit
+* quickguide
 * readonly-view
   * noch einmal optisch anpassen
   * besseres/überhaupt layout für die publication-liste (inkl. der aktuell angezeigten, fett?)
