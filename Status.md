@@ -16,6 +16,7 @@
   * wrapping bei langen singeline nachrichten
 * donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
 * datenschutz
+* suche: optisch zwischen podcasts/seite unterscheiden
 
 ### luto
 * chat: nachrichten falsche reihenfolge bei init-load
