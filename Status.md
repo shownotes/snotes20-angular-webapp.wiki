@@ -21,7 +21,6 @@
 * uberspace badge: https://uberspace.de/static/badges/badge-white-e5df2afe58196afe2908a6e38abc01686a2ef3a6.png
 
 ### luto
-* footer automatisch auf allen unterseiten
 * funktionierende ankerlinks
 * readonly-view: download
 * `/doc/:name/sigh`
