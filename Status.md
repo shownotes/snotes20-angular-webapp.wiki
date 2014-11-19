@@ -18,6 +18,7 @@
 * donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
 * datenschutz
 * suche: optisch zwischen podcasts/seite unterscheiden
+* uberspace badge: https://uberspace.de/static/badges/badge-white-e5df2afe58196afe2908a6e38abc01686a2ef3a6.png
 
 ### luto
 * chat: nachrichten falsche reihenfolge bei init-load
