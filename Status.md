@@ -22,27 +22,19 @@
 
 ### luto
 * chat: nachrichten falsche reihenfolge bei init-load
-* `/doc/:name`
-  * readonly-view
-    - [ ] js
-    - [ ] backend
+* footer automatisch auf allen unterseiten
+* funktionierende ankerlinks
+* readonly-view: download
 * `/doc/:name/sigh`
   - [ ] js
   - [ ] backend
-* `/archive`
-  - [ ] js
-  - [ ] backend
-* `/:podcast`
-  - [ ] js
-  - [ ] backend
+* `/:podcast`: AVG()
 * edit podcast
   - [ ] js
   - [ ] backend
 * edit episode
   - [ ] js
   - [ ] backend
-* footer automatisch auf allen unterseiten
-* funktionierende ankerlinks
 
 ## Später
 * link blacklist
