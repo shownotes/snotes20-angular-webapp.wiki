@@ -11,6 +11,7 @@
   * flattr-button
   * last/next-episode link in readonly (wolln wir das?)
   * vorläufige veröffentlichung kennzeichnen (mit banner wenn ausgewählt und in pub-liste)
+  * formats on mobile http://i.imgur.com/5ofhVHL.png (später)
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
 * edit podcast
 * chat
