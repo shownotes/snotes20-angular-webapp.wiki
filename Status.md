@@ -16,7 +16,6 @@
 * chat
   * textbox zu klein
   * wrapping bei langen singeline nachrichten
-* donate layout http://i.imgur.com/jXqgLof.png **iconlists allgemein ändern**
 * suche: optisch zwischen podcasts/seite unterscheiden
 
 ### luto
