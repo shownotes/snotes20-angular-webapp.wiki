@@ -19,10 +19,7 @@
 ## Später
 * link blacklist
 * `/admin/importstatus`
-* print css
-* colorpicker button stylen http://i.imgur.com/89wk8iR.png
 * suche textfeld mobile (ausklappen? verlinken?)
-* doc-view: podcaster change history
 * accessibility-zeug
 
 ## Blockers
