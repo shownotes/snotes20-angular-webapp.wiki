@@ -5,10 +5,6 @@
 * suche: optisch zwischen podcasts/seite unterscheiden
 
 ### luto
-* funktionierende checkboxen
-* funktionierende ankerlinks
-* readonly-view: download
-* from email
 * `/doc/:name/sigh`
   - [ ] js
   - [ ] backend
