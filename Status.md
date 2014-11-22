@@ -1,22 +1,7 @@
 ## #pppw14b-TODO
 
 ### kai
-* RawPodcaster => Podcaster (sigh)
-* edit view
-  * readonly-link
-  * quickguide
-* readonly-view
-  * noch einmal optisch anpassen
-  * besseres/überhaupt layout für die publication-liste (inkl. der aktuell angezeigten, fett?)
-  * flattr-button
-  * last/next-episode link in readonly (wolln wir das?)
-  * vorläufige veröffentlichung kennzeichnen (mit banner wenn ausgewählt und in pub-liste)
-  * formats on mobile http://i.imgur.com/5ofhVHL.png (später)
 * doc-view: shownoter/podcaster-forms umbrechen wenn zu klein
-* edit podcast
-* chat
-  * textbox zu klein
-  * wrapping bei langen singeline nachrichten
 * suche: optisch zwischen podcasts/seite unterscheiden
 
 ### luto
