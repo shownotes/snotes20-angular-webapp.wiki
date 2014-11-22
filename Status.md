@@ -5,10 +5,6 @@
 * suche: optisch zwischen podcasts/seite unterscheiden
 
 ### luto
-* `/doc/:name/sigh`
-  - [ ] js
-  - [ ] backend
-* `/:podcast`: AVG()
 * edit podcast
   - [ ] js
   - [ ] backend
@@ -21,7 +17,3 @@
 * `/admin/importstatus`
 * suche textfeld mobile (ausklappen? verlinken?)
 * accessibility-zeug
-
-## Blockers
-* https://github.com/tomchristie/django-rest-framework/issues/965#issuecomment-48324284
-
