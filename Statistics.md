@@ -2,6 +2,9 @@
 
 ## Ideas based on d3.js as visualization library 
 
+### REST-API by (@drake81)
+Found under https://github.com/shownotes/snotes20-restapi/wiki/Statistics
+
 ### Interactive TimeLine-Barplot for episodes and podcasts (@felipedsp)
 
 * Should be implemented in
@@ -22,9 +25,41 @@
 
 ### Possible problems
 
-* Not all episodes have a creat
+* All episodes have a created_date but not a date
+  * Assume that date is date where the episode was live
+  * maybe we should use episodes numbers not dates as X on the graph
 
 
+### Similarity of podcasts and episodes (@bratwurscht)
 
-# Similarity of podcasts and episodes (@bratwurscht)
+* Should be implemented in
+  1. https://shownot.es/statistics/
+  1. https://shownot.es/statistics/podcasts/episodes
 
+* Possible charts
+  1. http://bl.ocks.org/mbostock/4062045
+  
+### Required JSON for graph
+```json
+{
+"foo":"bar"
+}
+```
+
+### Wordclouds beside search (@bratwurscht)
+
+* Should be implemented in
+  1. https://shownot.es/archive/search/?q=foo 
+
+* Possible charts
+  1. https://www.jasondavies.com/wordcloud/#%2F%2Fwww.jasondavies.com%2Fwordcloud%2Fabout%2F **(before search)**
+  1. http://bl.ocks.org/mbostock/4060954 **(after search)**
+
+
+  
+### Required JSON for graph
+```json
+{
+"foo":"bar"
+}
+```
