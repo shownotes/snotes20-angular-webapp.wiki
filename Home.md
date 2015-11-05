@@ -1,5 +1,5 @@
 * [URLs](URLs)
-* [Statistics](Statistics)
+* [Brainstorm - Statistics](Statistics)
 
 ----
 
