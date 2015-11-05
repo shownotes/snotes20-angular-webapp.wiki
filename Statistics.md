@@ -52,8 +52,11 @@ Found under https://github.com/shownotes/snotes20-restapi/wiki/Statistics
   1. https://shownot.es/archive/search/?q=foo 
 
 * Possible charts
-  1. https://www.jasondavies.com/wordcloud/#%2F%2Fwww.jasondavies.com%2Fwordcloud%2Fabout%2F **(before search)**
-  1. http://bl.ocks.org/mbostock/4060954 **(after search)**
+ * **(before search)**
+    1. https://www.jasondavies.com/wordcloud/#%2F%2Fwww.jasondavies.com%2Fwordcloud%2Fabout%2F
+  * **(after search)**
+    1. http://bl.ocks.org/mbostock/4060954 
+    1. http://bl.ocks.org/WillTurman/4631136
 
 
   
