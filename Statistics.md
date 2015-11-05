@@ -2,8 +2,8 @@
 
 ## Ideas based on d3.js as visualization library 
 
-### REST-API by (@drake81)
-Found under https://github.com/shownotes/snotes20-restapi/wiki/Statistics
+### REST-API (@drake81)
+Found under https://github.com/shownotes/snotes20-restapi/wiki/Statistics (depends on JSON data)
 
 ### Interactive TimeLine-Barplot for episodes and podcasts (@felipedsp)
 
