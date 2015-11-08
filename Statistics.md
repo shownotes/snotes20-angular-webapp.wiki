@@ -15,7 +15,10 @@ Found under https://github.com/shownotes/snotes20-restapi/wiki/Statistics (depen
   1. https://square.github.io/crossfilter/
   1. http://bl.ocks.org/mbostock/4062085
   1. http://bl.ocks.org/mbostock/3943967
-  
+
+* Problems
+  1. We don't have a date for non live episodes. only for live podcasts discovered over hoersuppe API
+
 ### Required JSON for graph
 ```json
 {
