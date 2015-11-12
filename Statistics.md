@@ -11,8 +11,16 @@ We also need to build an overall corpus and generate the same tables for this. W
 Later on, the data from the extracted features must be reachable via REST. By achieving this, we need to build a proper API to generate and deliver the data for each graph to the angular frontend.
 The graphs will be implemented with the library [d3.js](http://d3js.org/). Therefore it's necessary to discover which JSON data is needed for the graphs.
 
-## Interactive TimeLine-Plot for episodes and podcasts (@felipedsp)
+## Interactive TimeLine-Plot for publications and podcasts (@felipedsp)
 
+Generate a Timeline on the top of the page, which enables the user to manually select a time periode.
+This could be used by a user to search for specific publication by time
+
+* Selecting a time range in the overall overview will show a list of podcasts which has publications in that time periode.
+* Selecting a time range while in the overview of a specific podcast the list of episode will be update in the same manner as above.
+* The selected time range in the overall overview should persist, if the user clicked on a podcast to visit the detail publication list.
+
+### Frontend specific urls
 * Should be implemented in
   1. https://shownot.es/archive/
   1. https://shownot.es/lk/
