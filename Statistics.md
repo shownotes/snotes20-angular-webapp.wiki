@@ -78,7 +78,20 @@ This could be used by a user to search for specific publication by time
   
 ### Required JSON for graph
 ```json
-{
-"foo":"bar"
-}
+[
+  {
+    "text":"search term 1",
+    "size":25
+  },
+  {
+    "text":"search term 2",
+    "size":10
+  },
+  {
+    ...
+  },
+  {
+    "text":"search term n",
+    "size":count
+  }
 ```
