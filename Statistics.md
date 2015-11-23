@@ -80,18 +80,19 @@ This could be used by a user to search for specific publication by time
 ```json
 [
   {
-    "text":"search term 1",
+    "text":"word 1",
     "size":25
   },
   {
-    "text":"search term 2",
+    "text":"word 2",
     "size":10
   },
   {
     ...
   },
   {
-    "text":"search term n",
+    "text":"word n",
     "size":count
   }
+]
 ```
