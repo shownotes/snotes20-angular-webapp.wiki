@@ -59,7 +59,16 @@ This could be used by a user to search for specific publication by time
 ### Required JSON for graph
 ```json
 {
-"foo":"bar"
+   "nodes":[
+      {"name": "pocdcastname1", "coverfile": "../blablub.png"},
+      {"name": "pocdcastname2", "coverfile": "../blubbla.png"},
+      …
+   ], 
+   "links:[
+      {"source": "podcastname1", "target": "podcastname2", "value":3},
+      {"source": "podcastname2", "target": "podcastname2", "value":5},
+      …
+   ]
 }
 ```
 
