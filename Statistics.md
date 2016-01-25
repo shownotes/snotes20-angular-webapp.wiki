@@ -87,21 +87,5 @@ This could be used by a user to search for specific publication by time
   
 ### Required JSON for graph
 ```json
-[
-  {
-    "text":"word 1",
-    "size":25
-  },
-  {
-    "text":"word 2",
-    "size":10
-  },
-  {
-    ...
-  },
-  {
-    "text":"word n",
-    "size":count
-  }
-]
+["Hallo", "Test", "Lorem", "Ipsum"]
 ```
